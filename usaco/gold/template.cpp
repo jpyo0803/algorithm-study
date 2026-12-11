@@ -1,5 +1,5 @@
 // (Gold)
-// https://usaco.org/
+// https://acmicpc.net/problem/
 
 #include <bits/stdc++.h>
 
@@ -11,9 +11,6 @@ int main() {
   ios::sync_with_stdio(false);
   cin.tie(nullptr);
   cout.tie(nullptr);
-  
-  // ifstream cin("input_file.in");
-  // ofstream cout("output_file.out");
 
   return 0;
 }
